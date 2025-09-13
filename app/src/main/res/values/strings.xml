@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Example_01</string>
+    <string name="app_version">1.0.0</string>
+    <string name="valbtback">BACK</string>
+    <string name="valbtsend">SEND</string>
+
+</resources>
